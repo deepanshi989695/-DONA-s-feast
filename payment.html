@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - DONA's FEAST</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="payment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="DONA's_Feast.html"><img src="logo2.jpeg" alt="Dona's Feast Logo" class="logo"></a>
+            <nav class="nav-menu">
+                <a href="DONA's_Feast.html" class="nav-link">Home</a>
+                <a href="Menu.html" class="nav-link">Menu</a>
+                <a href="our_story.html" class="nav-link">Our Story</a>
+                <a href="contact_us.html" class="nav-link">Contact Us</a>
+            </nav>
+            <div class="header-actions">
+                <a href="payment.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="checkout-container fade-in">
+            <!-- Checkout Form -->
+            <div class="checkout-form">
+                <h2 class="checkout-title">Checkout Details</h2>
+                
+                <form id="payment-form">
+                    <h3 class="checkout-section-title">Contact Information</h3>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="checkout-phone" class="form-control" placeholder="Phone Number" required>
+                        <div id="phone-error" style="color: #e74c3c; font-size: 0.85rem; display: none; margin-top: 5px; font-weight: 500;">Please enter exactly 10 valid digits.</div>
+                    </div>
+
+                    <h3 class="checkout-section-title-mt">Delivery Address</h3>
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Full Name" required>
+                    </div>
+                    <div class="checkout-flex-row">
+                        <div class="form-group checkout-flex-col">
+                            <select class="form-control" required>
+                                <option value="" disabled selected>Select Hostel</option>
+                                <option value="Aristotle - A">Aristotle - A</option>
+                                <option value="Aristotle - B">Aristotle - B</option>
+                                <option value="Archimedes - A">Archimedes - A</option>
+                                <option value="Archimedes - B">Archimedes - B</option>
+                                <option value="Franklin - A">Franklin - A</option>
+                                <option value="Franklin - B">Franklin - B</option>
+                                <option value="Alfred - A">Alfred Noble - A</option>
+                                <option value="Alfred - B">Alfred Noble - B</option>
+                                <option value="Marco Polo">Marco Polo</option>
+                                <option value="Armstrong">Armstrong</option>
+                                <option value="IBN - A">IBN - A</option>
+                                <option value="IBN - B">IBN - B</option>
+                                <option value="IBN - C">IBN - C</option>
+                                <option value="PI - A">PI - A</option>
+                                <option value="Nightingale - A">Nightingale - A</option>
+                                <option value="Nightingale - B">Nightingale - B</option>
+                                <option value="Vasco da Gama">Vasco da Gama</option>
+                                <option value="Columbus">Columbus</option>
+                            </select>
+                        </div>
+                        <div class="form-group checkout-flex-col">
+                            <input type="text" id="checkout-room" class="form-control" placeholder="Room No." required pattern="\d{3}" maxlength="3" title="Please enter exactly 3 digits">
+                            <div id="room-error" style="color: #e74c3c; font-size: 0.85rem; display: none; margin-top: 5px; font-weight: 500;">Please enter exactly 3 digits.</div>
+                        </div>
+                    </div>
+
+                    <h3 class="checkout-section-title-mt">Payment Method</h3>
+                    <div class="payment-methods">
+                        <div class="payment-card active">
+                            <i class="fab fa-google-pay"></i>
+                            <div>UPI</div>
+                        </div>
+                    </div>
+
+                    <div id="upi-details">
+                        <div class="form-group">
+                            <input type="text" id="checkout-upi" class="form-control" placeholder="Enter UPI ID (e.g. name@upi)" required pattern="[a-zA-Z0-9.\-_]{2,256}@[a-zA-Z]{2,64}">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn checkout-submit-btn">Place Order Now</button>
+                </form>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="order-summary">
+                <h3 class="summary-title">Order Summary</h3>
+                <div id="cart-items-container">
+                    <!-- Items will be injected here by JS -->
+                </div>
+                
+                <div class="summary-totals-container">
+                    <div class="summary-totals-row">
+                        <span>Subtotal</span>
+                        <span id="subtotal">₹0</span>
+                    </div>
+                    <div class="summary-totals-row">
+                        <span>Taxes & Fees</span>
+                        <span id="taxes">₹0</span>
+                    </div>
+                    <div class="summary-totals-row">
+                        <span>Delivery</span>
+                        <span>₹40</span>
+                    </div>
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span id="total" class="summary-total-value">₹0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom footer-checkout-bottom">
+                <p>&copy; 2026 Dona's Feast Cafe Private Limited. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Order Success Modal -->
+    <div id="orderSuccessModal" class="modal">
+        <div class="modal-content">
+            <i class="fas fa-check-circle success-icon"></i>
+            <h2>Order Placed!</h2>
+            <p>Payment Successful! Thank you for ordering from Dona's Feast. Your order will be delivered soon.</p>
+            <button id="orderOkBtn" class="btn">Return to Home</button>
+        </div>
+    </div>
+
+    <script src="global.js"></script>
+    <script src="payment.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DONA's FEAST</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="contact_us.css">
+</head>
+<body>
+   
+        <header class="header">
+        <div class="header-inner">
+            <a href="DONA's_Feast.html"><img src="logo2.jpeg" alt="Dona's Feast Logo" class="logo"></a>
+            
+            <nav class="nav-menu">
+                <a href="DONA's_Feast.html" class="nav-link">Home</a>
+                <a href="Menu.html" class="nav-link">Menu</a>
+                <a href="our_story.html" class="nav-link">Our Story</a>
+                <a href="contact_us.html" class="nav-link">Contact Us</a>
+            </nav>
+            
+            <div style="display: flex; gap: 20px; align-items: center;">
+                <a href="https://www.instagram.com/the.dona.s.feast?igsh=ejY1NnN5MGkzb2Q=" target="_blank" style="color: var(--white); font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
+                <a href="payment.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <div class="main container page-container">
+        <div class="left">
+            <div id="text">Have a question ?</div>
+            <div id="text2">We love to hear from our customers!</div>
+            <img src="contact.png" id="image">
+            <div class="text3"><h3>DONA's Customer Care Number</h3></div>
+            <div class="text4">89507-XXXXX (ABC)</div>
+            <div class="text3"><h3>DONA's Contact Address</h3></div>
+            <div class="text4">Chitkara Woods,</div>
+            <div class="text4">Chitkara University,</div>
+            <div class="text4">Rajpura-140401,Patiala</div>
+        </div>
+        <div class="right">
+            <form class="form" id="contactForm" action="thanks.html">
+                <div class="form-group">
+                    <label for="name" style="display:block; margin-bottom:5px; font-weight:500;">Name :</label>
+                    <input id="name" class="form-control" type="text" required placeholder="Your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email" style="display:block; margin-bottom:5px; font-weight:500;">Email :</label>
+                    <input id="email" class="form-control" type="email" required placeholder="you@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone" style="display:block; margin-bottom:5px; font-weight:500;">Phone :</label>
+                    <input id="phone" class="form-control" type="tel" required placeholder="Your contact number">
+                </div>
+                <div class="form-group">
+                    <label for="subject" style="display:block; margin-bottom:5px; font-weight:500;">Subject :</label>
+                    <input id="subject" class="form-control" type="text" required placeholder="What is this regarding?">
+                </div>
+                <div class="form-group">
+                    <label for="message" style="display:block; margin-bottom:5px; font-weight:500;">Message :</label>
+                    <textarea id="message" class="form-control" rows="5" placeholder="Your Question/Suggestion" required></textarea>
+                </div>
+                <div class="btns" style="display: flex; gap: 15px; margin-top: 10px;">
+                    <button type="submit" class="btn" id="submitBtn">
+                        <span class="btn-text">SUBMIT</span>
+                        <i class="fas fa-paper-plane" style="margin-left: 8px;"></i>
+                    </button>
+                    <button type="reset" class="btn btn-outline">CLEAR</button>
+                </div>
+                <div id="formFeedback" style="margin-top: 15px; display: none; font-weight: 500; color: #1E824C; text-align: center; background: #e8f5e9; padding: 10px; border-radius: 8px;"></div>
+            </form>
+        </div>
+        
+
+    </div>
+        <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Dona's Feast</h3>
+                    <p>Serving happiness, one bite at a time. Fresh ingredients, bold flavors, unforgettable taste.</p>
+                </div>
+                <div class="footer-col">
+                    <h3 style="color: var(--white); font-size: 1.2rem;">Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="DONA's_Feast.html">Home</a>
+                        <a href="Menu.html">Menu</a>
+                        <a href="our_story.html">Our Story</a>
+                        <a href="contact_us.html">Contact Us</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3 style="color: var(--white); font-size: 1.2rem;">Legal</h3>
+                    <div class="footer-links">
+                        <a href="terms.html">Terms & Conditions</a>
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="refund.html">Refund and Returns</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dona's Feast Cafe Private Limited. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+    
+</body>
+</html>

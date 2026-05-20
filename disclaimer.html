@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<style>
+body{
+    overflow-x: hidden;
+    margin: 0;
+    color: #2F2F2F;
+    padding-top: 80px;
+    font-family:'Poppins',sans-serif;
+    background:#F4F4F4;
+}
+.TopPanel{
+    width:100%;
+    height:80px;
+    background:#4B3F36;
+    display:flex;
+    box-shadow:0 6px 20px rgba(0,0,0,0.25);
+    color:#f5f5f5;
+    position:fixed;
+    top:0;
+    left:0;
+}
+.Panelleft{
+    width: 40%;
+    display:flex;
+}
+.Panelright{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    width:60%;
+}
+.Panelright a{
+    text-decoration:none;
+    color:#f5f5f5;
+    font-size:12px;
+}
+.logo{
+    width:65px;
+    height:65px;
+    padding-top:8px;
+    margin-left:80px;
+    border-radius:50%;
+}
+.main{
+    display:flex;
+}
+.left{
+    width:50%;
+    padding-left:120px;
+    color:rgb(83,19,19);
+}
+#text{
+    font-size:70px;
+}
+#text2{
+    font-size:30px;
+}
+#image{
+    width:400px;
+}
+.right{
+    width:40%;
+    margin:20px 120px;
+    border:2px solid rgb(83,19,19);
+    border-radius:10%;
+    background:white;
+}
+.form{
+    margin:60px 50px;
+}
+input{
+    display:block;
+    border:none;
+    border-bottom:2px solid #333;
+    width:100%;
+    margin-bottom:20px;
+}
+label{
+    display:block;
+    padding-bottom:10px;
+    font-size:20px;
+}
+textarea{
+    width:100%;
+    height:120px;
+    border:2px solid rgb(83,19,19);
+    border-radius:10px;
+}
+button{
+    margin-top:20px;
+    height:45px;
+    width:240px;
+    padding:10px 25px;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+button:hover{
+    background-color: #958980;
+}
+</style>
+</head>
+
+<body>
+
+<div class="TopPanel">
+    <div class="Panelleft">
+        <img src="logo.jpeg" class="logo">
+    </div>
+    <div class="Panelright">
+        <a href="home.html"><h2>Home</h2></a>
+        <a href="Menu.html"><h2>Menu</h2></a>
+        <a href="our_story.html"><h2>Our Story</h2></a>
+        <a href="contact.html"><h2>Contact Us</h2></a>
+        <a href="https://instagram.com/dona.s.feast/"target="_blank"><h2>Social Media</h2></a>
+    </div>
+</div>
+
+<div class="main">
+
+<div class="left">
+    <div id="text">Have a question ?</div>
+    <div id="text2">We love to hear from our customers!</div>
+    <img src="contact_us.jpeg" id="image">
+    <div class="text3"><h3>DONA's Customer Care Number</h3></div>
+    <div class="text4">89507-24194 (Deepanshi)</div>
+    <div class="text3"><h3>DONA's Contact Address</h3></div>
+    <div class="text4">Chitkara Woods,</div>
+    <div class="text4">Chitkara University,</div>
+    <div class="text4">Rajpura-140401,Patiala</div>
+   
+</div>
+
+<div class="right">
+    <form class="form" action="thanks.html">
+        
+        <label>Name :</label>
+        <input type="text" required>
+
+        <label>Email :</label>
+        <input type="email" required>
+
+        <label>Phone :</label>
+        <input type="tel" required>
+
+        <label>Subject :</label>
+        <input type="text" required>
+
+        <textarea placeholder="Your Question/Suggestion"></textarea>
+
+        <button type="submit">SUBMIT</button>
+        <button type="reset">CLEAR</button>
+
+    </form>
+</div>
+
+</div>
+
+</body>
+</html>
